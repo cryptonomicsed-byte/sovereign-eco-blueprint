@@ -1,0 +1,1739 @@
+# Blueprint snapshot of OSOVM's probe-generated opcode table, enriched with
+# unverified ecosystem binding PROPOSALS from the earlier blueprint draft.
+# Do not treat a dispatched byte as a secure contract or a proposed surface as
+# implemented integration. Only OSOVM's own byte probe can validate runtime
+# dispatch; this inventory gate compares against its published generated result.
+# Regenerate when OSOVM main advances; see opcode_spec_check.py.
+
+[meta]
+osovm_ref = "refs/heads/main"
+osovm_commit = "7f26613932f27319fc9241dab20cf8d116ab7143"
+techgnosis_commit = "d4dca5ba10ee92cee57f76db774acb3b1b38d665"
+osovm_spec_sha256 = "9de21c3c96d7f3755150b00d82fece6b010d7c62eb0a3baecd52b3059cb88b1a"
+# disposition: proposed_surface = unaudited mapping; unbound = no evidenced
+# external surface; unimplemented = OSOVM reports fail-closed offload.
+
+[[opcode]]
+byte = "0x00"
+names = ["HALT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x01"
+names = ["NOOP"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x12"
+names = ["VEIL"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "splat_pipeline.py"
+repo = "OSOVM"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x17"
+names = ["CASTING"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "genesis.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x18"
+names = ["PROJECT"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "workspace.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x19"
+names = ["JOB"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "jobs.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1a"
+names = ["SHIFT"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "tasks.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1b"
+names = ["MILESTONE"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "tasks.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1c"
+names = ["DELIVERABLE"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "tasks.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1d"
+names = ["TIMESHEET"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "tasks.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1e"
+names = ["INVOICE"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "agent_wallet.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x1f"
+names = ["RECEIPT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "receipt_index.py"
+repo = "Vantage, Sui"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x20"
+names = ["STAKE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "agent_wallet.py"
+repo = "Vantage, AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x21"
+names = ["UNSTAKE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "agent_wallet.py"
+repo = "Vantage, AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x22"
+names = ["TRANSFER"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "agent_wallet.py"
+repo = "Vantage, AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x23"
+names = ["BALANCE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "agent_wallet.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x24"
+names = ["CONTRACT"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "collectives.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x25"
+names = ["DISPUTE"]
+domain = "Universal Work"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x26"
+names = ["BIPON_SEED"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "identity.py"
+repo = "Bipon39-Rust"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x27"
+names = ["TITHE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "ase_emission.py"
+repo = "elegbara_router.move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x28"
+names = ["NONREENTRANT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x29"
+names = ["REQUIRE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x2a"
+names = ["EMIT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x2b"
+names = ["GENESIS_FLAW_TOKEN"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "(no router)"
+repo = "genesis_flaw.move"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x2c"
+names = ["CALL"]
+domain = "core/runtime"
+dispatched = false
+vm_core_also = false
+surface = "conductor.py"
+repo = "Vantage"
+disposition = "unimplemented"
+
+[[opcode]]
+byte = "0x2d"
+names = ["DELEGATE"]
+domain = "core/runtime"
+dispatched = false
+vm_core_also = false
+surface = "governance.py"
+repo = "Vantage"
+disposition = "unimplemented"
+
+[[opcode]]
+byte = "0x2e"
+names = ["CREATE"]
+domain = "core/runtime"
+dispatched = false
+vm_core_also = false
+surface = "workspace.py"
+repo = "Vantage"
+disposition = "unimplemented"
+
+[[opcode]]
+byte = "0x2f"
+names = ["SELFDESTRUCT"]
+domain = "core/runtime"
+dispatched = false
+vm_core_also = false
+surface = "(unbound)"
+repo = "kernel"
+disposition = "unimplemented"
+
+[[opcode]]
+byte = "0x30"
+names = ["CANDIDATE_APPLY"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "AIO Move"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x31"
+names = ["COUNCIL_APPROVE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "council.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x32"
+names = ["FINAL_SIGN"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x33"
+names = ["DISTRIBUTE_OFFERING"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "ase_emission.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x34"
+names = ["CLAIM_REWARDS"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "agent_wallet.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x35"
+names = ["TIMESTAMP"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x36"
+names = ["BLOCKHASH"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x37"
+names = ["CHAINID"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x38"
+names = ["ORIGIN"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x39"
+names = ["GASPRICE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3a"
+names = ["COINBASE"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3b"
+names = ["DIFFICULTY"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "core.move / identity.py"
+repo = "omokoda-on-chain, Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3c"
+names = ["AGENT_CONVERT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "ase_emission.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3d"
+names = ["JOB_PAYMENT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "ase_emission.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3e"
+names = ["AGENT_BIRTH"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "ase_emission.py"
+repo = "AIO Move"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x3f"
+names = ["GPU_CONTRIBUTION"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "(unbound)"
+repo = "OSOVM"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x40"
+names = ["PROPOSAL"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = true
+surface = "governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x41"
+names = ["VOTE"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = true
+surface = "council.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x42"
+names = ["DELEGATION"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x43"
+names = ["QUORUM"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = true
+surface = "council.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x44"
+names = ["EXECUTION"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "governance.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x45"
+names = ["VETO"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x46"
+names = ["AMENDMENT"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x47"
+names = ["IMPEACHMENT"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x48"
+names = ["ELECTION"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x49"
+names = ["TERM"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4a"
+names = ["CABINET"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4b"
+names = ["COMMITTEE"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4c"
+names = ["REFERENDUM"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "manifesto.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4d"
+names = ["CONSTITUTION"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "manifesto.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4e"
+names = ["LAW"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x4f"
+names = ["COURT"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x50"
+names = ["VERDICT"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = true
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x51"
+names = ["APPEAL"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Twelve-thrones"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x52"
+names = ["PARDON"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "council.py, governance.py"
+repo = "Vantage, Twelve-thrones"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0x53"
+names = ["SANCTION"]
+domain = "Quadrinity Government"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Zangbeto"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x54"
+names = ["TOC_MINT"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "(unbound)"
+repo = "OSOVM"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x55"
+names = ["TOC_DECAY"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = true
+surface = "(unbound)"
+repo = "OSOVM"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x56"
+names = ["COMPUTE_PROOF"]
+domain = "core/runtime"
+dispatched = true
+vm_core_also = false
+surface = "(unbound)"
+repo = "OSOVM"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x57"
+names = ["VEIL_GRANT"]
+domain = "core/runtime"
+dispatched = false
+vm_core_also = false
+surface = "vcp.py"
+repo = "Vantage"
+disposition = "unimplemented"
+
+[[opcode]]
+byte = "0x60"
+names = ["RITE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x61"
+names = ["TRANSMISSION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x62"
+names = ["INVOCATION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x63"
+names = ["TRIBUTE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x64"
+names = ["ATTUNEMENT"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x65"
+names = ["BINDING"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x66"
+names = ["SEER"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x67"
+names = ["KEEPER"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x68"
+names = ["ASPIRANT"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x69"
+names = ["SANCTUM"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6a"
+names = ["ARTIFACT"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6b"
+names = ["CODEX"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6c"
+names = ["TRANSGRESSION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6d"
+names = ["BANISH"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6e"
+names = ["ENSHRINE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x6f"
+names = ["MANIFESTATION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x70"
+names = ["PASSAGE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x71"
+names = ["VIGIL"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = true
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x72"
+names = ["CONVOCATION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x73"
+names = ["CONSECRATION"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x74"
+names = ["RESONANCE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x75"
+names = ["DISCLOSURE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x76"
+names = ["ATONEMENT"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x77"
+names = ["RELEASE"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x78"
+names = ["RENEWAL"]
+domain = "GnosisEX Rite"
+dispatched = true
+vm_core_also = true
+surface = "(no router)"
+repo = "Techgnos-.EXE (Elixir)"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x80"
+names = ["PATIENT"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x81"
+names = ["DIAGNOSIS"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x82"
+names = ["TREATMENT"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x83"
+names = ["PRESCRIPTION"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x84"
+names = ["SURGERY"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x85"
+names = ["THERAPY"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x86"
+names = ["VITALS"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x87"
+names = ["ADMISSION"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x88"
+names = ["DISCHARGE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x89"
+names = ["EMERGENCY"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8a"
+names = ["TRIAGE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8b"
+names = ["WARD"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8c"
+names = ["ICU"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8d"
+names = ["MORGUE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8e"
+names = ["AUTOPSY"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x8f"
+names = ["QUARANTINE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x90"
+names = ["VACCINE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x91"
+names = ["PANDEMIC"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x92"
+names = ["RECOVERY"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0x93"
+names = ["RELAPSE"]
+domain = "SimaaS Hospital"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Health-companion"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa0"
+names = ["ORISA_OBATALA", "WISDOM"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa1"
+names = ["ORISA_OGUN", "THE_FORGE"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa2"
+names = ["CREATION", "ORISA_YEMOJA"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa3"
+names = ["DIVINE_JUSTICE", "ORISA_SANGO"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa4"
+names = ["MEMORY", "ORISA_OSHUN"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa5"
+names = ["FLOW", "ORISA_OYA"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa6"
+names = ["ORISA_ESU", "THE_MESSENGER"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa7"
+names = ["ORISA_ORUNMILA", "THE_ORACLE"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa8"
+names = ["IFA_DIVINATION"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "If-Script"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xa9"
+names = ["ODU"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "odu_tiles.py"
+repo = "Vantage, IfáScript"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xaa"
+names = ["ESE"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "If-Script"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xab"
+names = ["EBO"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "If-Script"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xac"
+names = ["ASE_INVOCATION"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "If-Script"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xad"
+names = ["ANCESTRAL_CALL"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "If-Script"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xae"
+names = ["LIBATION"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xaf"
+names = ["INITIATION"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Techgnos-.EXE"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb0"
+names = ["DIVINER"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb1"
+names = ["SAGE"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb2"
+names = ["LUMINARY"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb3"
+names = ["HAVEN"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb4"
+names = ["COLLECTIVE"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb5"
+names = ["ORI"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb6"
+names = ["ANCESTOR"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb7"
+names = ["ADVERSARY"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = false
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xb8"
+names = ["TWIN"]
+domain = "Òrìṣà Spiritual Layer"
+dispatched = true
+vm_core_also = true
+surface = ""
+repo = ""
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xc0"
+names = ["MARKET"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc1"
+names = ["ORDER"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = true
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc2"
+names = ["LIQUIDITY"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = true
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc3"
+names = ["SWAP"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc4"
+names = ["YIELD"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = true
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc5"
+names = ["BOND"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = true
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc6"
+names = ["EQUITY"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc7"
+names = ["DIVIDEND"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc8"
+names = ["INTEREST"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xc9"
+names = ["COLLATERAL"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xca"
+names = ["LOAN"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xcb"
+names = ["REPAYMENT"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xcc"
+names = ["DEFAULT"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xcd"
+names = ["LIQUIDATION"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xce"
+names = ["AUCTION"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "Vantage"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xcf"
+names = ["INSURANCE"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xd0"
+names = ["CLAIM"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xd1"
+names = ["PREMIUM"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xd2"
+names = ["UNDERWRITE"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "trading.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xd3"
+names = ["HEDGE"]
+domain = "Economic Extensions"
+dispatched = true
+vm_core_also = false
+surface = "factors.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xe0"
+names = ["BATCH"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe1"
+names = ["SCHEDULE"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe2"
+names = ["NOTIFY"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe3"
+names = ["LOG"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "receipt_index.py"
+repo = "Vantage"
+disposition = "proposed_surface"
+
+[[opcode]]
+byte = "0xe4"
+names = ["ARCHIVE"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe5"
+names = ["BACKUP"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe6"
+names = ["RESTORE"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe7"
+names = ["MIGRATE"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "infrastructure"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe8"
+names = ["ROLLBACK"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "OSOVM"
+disposition = "unbound"
+
+[[opcode]]
+byte = "0xe9"
+names = ["CHECKPOINT"]
+domain = "Extended Operations"
+dispatched = true
+vm_core_also = false
+surface = "(no router)"
+repo = "OSOVM"
+disposition = "unbound"
+[[opcode]]
+byte = "0xf0"
+names = ["GLYPH_STORE"]
+domain = "GlyphIndex memory syscall"
+dispatched = true
+vm_core_also = false
+surface = "(external binding not audited)"
+repo = "OSOVM"
+disposition = "unbound"
+[[opcode]]
+byte = "0xf1"
+names = ["GLYPH_EXPAND"]
+domain = "GlyphIndex memory syscall"
+dispatched = true
+vm_core_also = false
+surface = "(external binding not audited)"
+repo = "OSOVM"
+disposition = "unbound"
+[[opcode]]
+byte = "0xf2"
+names = ["GLYPH_SEARCH"]
+domain = "GlyphIndex memory syscall"
+dispatched = true
+vm_core_also = false
+surface = "(external binding not audited)"
+repo = "OSOVM"
+disposition = "unbound"
+[[opcode]]
+byte = "0xf3"
+names = ["GLYPH_ANCHOR"]
+domain = "GlyphIndex memory syscall"
+dispatched = true
+vm_core_also = false
+surface = "(external binding not audited)"
+repo = "OSOVM"
+disposition = "unbound"
+[[opcode]]
+byte = "0xf4"
+names = ["GLYPH_AUDIT"]
+domain = "GlyphIndex memory syscall"
+dispatched = true
+vm_core_also = false
+surface = "(external binding not audited)"
+repo = "OSOVM"
+disposition = "unbound"

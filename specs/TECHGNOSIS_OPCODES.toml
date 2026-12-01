@@ -1,0 +1,311 @@
+# Techgnosis v1 attribute-byte history and v2 binding PROPOSALS.
+# old_byte records the pre-v2 compiler; target_byte is a proposal, NOT active
+# until bound_in_compiler is true. Compiler v2 binds by NAME from its own
+# TECHGNOSIS_BINDINGS.toml and OSOVM's generated OPCODE_SPEC.toml.
+# domain/surface/repo are unaudited design candidates, not implementation proof.
+# kind=new requires an unallocated byte; kind=semantic is not an equivalence
+# proof. drop/directive are not instructions. Reconcile alongside OSOVM spec.
+
+[meta]
+attributes = 27
+compiler_bound = 5
+unbound_proposals = 20
+not_opcodes = 2
+model = "Techgnosis : OSOVM :: Solidity : EVM (design goal, not implemented)"
+
+[[attribute]]
+name = "guardian"
+old_byte = "0x10"
+target_byte = "0x58"
+kind = "new"
+domain = "Government"
+surface = "Twelve-thrones Move / council.py"
+repo = "Twelve-thrones, Vantage"
+bound_in_compiler = false
+note = "Governance root: council set + threshold"
+
+[[attribute]]
+name = "impact"
+old_byte = "0x11"
+target_byte = ""
+kind = "drop"
+domain = "-"
+surface = "-"
+repo = "-"
+bound_in_compiler = false
+note = "Deleted by OSOVM as an I-12/I-13 caller-priced mint. Use @tocMint (work -> Synapse)."
+
+[[attribute]]
+name = "collaboration"
+old_byte = "0x12"
+target_byte = "0x24"
+kind = "semantic"
+domain = "Universal Work"
+surface = "collectives.py"
+repo = "Vantage"
+bound_in_compiler = false
+note = "CONTRACT = agreement between parties"
+
+[[attribute]]
+name = "ritual"
+old_byte = "0x13"
+target_byte = "0x60"
+kind = "semantic"
+domain = "GnosisEX"
+surface = "TechGnØŞ.EXE"
+repo = "Techgnos-.EXE"
+bound_in_compiler = false
+note = "RITE = formal sacred procedure"
+
+[[attribute]]
+name = "shrineSplit"
+old_byte = "0x14"
+target_byte = "0x59"
+kind = "new"
+domain = "Church"
+surface = "TechGnØŞ.EXE / AIO"
+repo = "Techgnos-.EXE, AIO Move"
+bound_in_compiler = false
+note = "Allocation of an offering (50/25/15/10); TITHE is the tax"
+
+[[attribute]]
+name = "odùMap"
+old_byte = "0x16"
+target_byte = "0xa9"
+kind = "semantic"
+domain = "Spiritual"
+surface = "odu_tiles.py"
+repo = "Omo-koda2, IfáScript"
+bound_in_compiler = false
+note = "ODU = sacred sign"
+
+[[attribute]]
+name = "citizenCast"
+old_byte = "0x17"
+target_byte = "0x17"
+kind = "semantic"
+domain = "Genesis"
+surface = "genesis.py"
+repo = "Vantage"
+bound_in_compiler = false
+note = "CASTING = role assignment to a citizen"
+
+[[attribute]]
+name = "projectForge"
+old_byte = "0x18"
+target_byte = "0x18"
+kind = "semantic"
+domain = "Universal Work"
+surface = "tasks.py / jobs.py"
+repo = "Vantage"
+bound_in_compiler = false
+note = "PROJECT = work initiative"
+
+[[attribute]]
+name = "royaltyFlow"
+old_byte = "0x19"
+target_byte = "0x3d"
+kind = "semantic"
+domain = "Economy"
+surface = "ase_emission.py"
+repo = "AIO Move"
+bound_in_compiler = false
+note = "JOB_PAYMENT carries the 10/5/85 royalty split"
+
+[[attribute]]
+name = "sensorQuorum"
+old_byte = "0x1a"
+target_byte = "0x5a"
+kind = "new"
+domain = "Physical"
+surface = "witness.py"
+repo = "Vantage"
+bound_in_compiler = false
+note = "Witness quorum for capture (2-of-3 / 3-of-5)"
+
+[[attribute]]
+name = "glyphInvoke"
+old_byte = "0x1b"
+target_byte = "0x5b"
+kind = "new"
+domain = "Memory"
+surface = "glyph_vault.py"
+repo = "GlyphIndex"
+bound_in_compiler = false
+note = "Memory-graph glyph query"
+
+[[attribute]]
+name = "trinityBind"
+old_byte = "0x1c"
+target_byte = "0x65"
+kind = "semantic"
+domain = "Memory"
+surface = "memory_vault.py"
+repo = "Triune-Memory"
+bound_in_compiler = false
+note = "BINDING = constraint between memory layers"
+
+[[attribute]]
+name = "quadrinityGov"
+old_byte = "0x1d"
+target_byte = "0x40"
+kind = "semantic"
+domain = "Government"
+surface = "governance.py"
+repo = "Twelve-thrones"
+bound_in_compiler = false
+note = "PROPOSAL = governance entry point"
+
+[[attribute]]
+name = "ethicalGate"
+old_byte = "0x1e"
+target_byte = "0x5c"
+kind = "new"
+domain = "Security"
+surface = "Zangbeto"
+repo = "Zangbeto"
+bound_in_compiler = false
+note = "Pre-act ethical gate; advisory, never authorising"
+
+[[attribute]]
+name = "merkleRoot"
+old_byte = "0x1f"
+target_byte = "0x1f"
+kind = "semantic"
+domain = "Proof"
+surface = "receipt_index.py"
+repo = "Vantage, Sui"
+bound_in_compiler = false
+note = "RECEIPT = immutable proof"
+
+[[attribute]]
+name = "pbkdfDerive"
+old_byte = "0x20"
+target_byte = "0x5d"
+kind = "new"
+domain = "Identity"
+surface = "identity.py"
+repo = "Bipon39-Rust"
+bound_in_compiler = false
+note = "Vault key stretching (distinct from BIPON_SEED)"
+
+[[attribute]]
+name = "hexagramFlip"
+old_byte = "0x21"
+target_byte = "0xa8"
+kind = "semantic"
+domain = "Spiritual"
+surface = "IfáScript"
+repo = "If-Script"
+bound_in_compiler = false
+note = "IFA_DIVINATION = oracle reading"
+
+[[attribute]]
+name = "akashProvision"
+old_byte = "0x22"
+target_byte = "0x3f"
+kind = "semantic"
+domain = "Compute"
+surface = ""
+repo = "OSOVM"
+bound_in_compiler = false
+note = "GPU_CONTRIBUTION = compute provisioning"
+
+[[attribute]]
+name = "langChain"
+old_byte = "0x23"
+target_byte = "0x5e"
+kind = "new"
+domain = "Cognition"
+surface = "omokoda_cognition_proxy.py"
+repo = "Vantage, kernel"
+bound_in_compiler = false
+note = "Model routing / inference dispatch"
+
+[[attribute]]
+name = "witnessLog"
+old_byte = "0x24"
+target_byte = "0x5f"
+kind = "new"
+domain = "Physical"
+surface = "witness.py"
+repo = "Vantage"
+bound_in_compiler = false
+note = "Independent observation record"
+
+[[attribute]]
+name = "survivalPillar"
+old_byte = "0x25"
+target_byte = "0xea"
+kind = "new"
+domain = "Economy"
+surface = "agent_wallet.py"
+repo = "AIO"
+bound_in_compiler = false
+note = "Agent upkeep floor (compute + storage)"
+
+[[attribute]]
+name = "biponSeed"
+old_byte = "0x26"
+target_byte = "0x26"
+kind = "semantic"
+domain = "Identity"
+surface = "identity.py"
+repo = "Bipon39-Rust"
+bound_in_compiler = true
+note = "BIPON_SEED = HD derivation"
+
+[[attribute]]
+name = "tithe"
+old_byte = "0x27"
+target_byte = "0x27"
+kind = "exact"
+domain = "Economy"
+surface = "elegbara_router.move"
+repo = "AIO Move"
+bound_in_compiler = true
+note = "TITHE = 3.69% system tax"
+
+[[attribute]]
+name = "sabbath"
+old_byte = "0x28"
+target_byte = ""
+kind = "directive"
+domain = "Time"
+surface = "Koodu / Oya"
+repo = "Koodu, Oya"
+bound_in_compiler = false
+note = "Not an opcode: a temporal precondition the compiler emits"
+
+[[attribute]]
+name = "nonreentrant"
+old_byte = "0x29"
+target_byte = "0x28"
+kind = "exact"
+domain = "Kernel"
+surface = "omokoda-core"
+repo = "Omokoda"
+bound_in_compiler = true
+note = "NONREENTRANT = guard"
+
+[[attribute]]
+name = "genesisFlawToken"
+old_byte = "0x2a"
+target_byte = "0x2b"
+kind = "semantic"
+domain = "Genesis"
+surface = "genesis_flaw.move"
+repo = "omokoda-on-chain"
+bound_in_compiler = true
+note = "GENESIS_FLAW_TOKEN = block-0 ASHE"
+
+[[attribute]]
+name = "veil"
+old_byte = "0x2b"
+target_byte = "0x12"
+kind = "exact"
+domain = "Compute"
+surface = "splat_pipeline.py"
+repo = "OSOVM"
+bound_in_compiler = true
+note = "VEIL = VeilSim execution"

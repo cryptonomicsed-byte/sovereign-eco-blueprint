@@ -58,7 +58,7 @@ A daily resonance engine that modulates agent behavior based on the time-stream,
 ### Core Invariants Verified
 1.  **Identity Anchor**: DNA fingerprints are deterministic and permanent; `IdentityMerkleTree::from_soul` binds `agent_id + birth_timestamp + odu_index + dna`.
 2.  **Sealed Memory**: Private thoughts encrypted with Argon2id + ChaCha20Poly1305; `/private` is a hard fail on non-local providers (no silent rerouting).
-3.  **Hermetic Gate**: Pre-execution ethics evaluation across all 7 principles, plus Sabbath gate (Sunday-only soul mutations) and Ebo exception (Advisory / Caution / Critical deliberation).
+3.  **Hermetic Gate**: Pre-execution ethics evaluation across all 7 principles, plus Sabbath gate (Saturday-only soul mutations) and Ebo exception (Advisory / Caution / Critical deliberation).
 4.  **Tier Enforcement**: Reputation strictly controls tool access; `difficulty(rep) = 107 / BB(5)^((rep-80)/20)` compresses earning above tier-5 threshold.
 5.  **Workspace Integrity**: Boundary validation ensures all operations stay within the defined environment.
 6.  **Receipt Chain**: `ActReceipt` carries `PoCWProof` (steps, bb_bound, tape_hash), `EpistemicSeverity`, `previous_hash` — `dry_run` is a structural invariant fixed to `false`.
